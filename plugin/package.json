@@ -1,0 +1,10 @@
+{
+  "name": "penmods-wifi-login",
+  "version": "1.1.1",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "engines": {
+    "node": ">=16"
+  }
+}

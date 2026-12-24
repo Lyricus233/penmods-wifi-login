@@ -1,0 +1,10 @@
+{
+  "id": "penmods-wifi-login",
+  "name": "WiFi 认证",
+  "version": "1.1.1",
+  "author": "Codex · 协议源自 xiroic-x/wifi-login",
+  "description": "选择 WiFi，检测认证页，使用 Panabit 或 H3C iMC 账号登录。",
+  "main_qml": "Main.qml",
+  "main_so": "",
+  "icon": "settings/plugin"
+}

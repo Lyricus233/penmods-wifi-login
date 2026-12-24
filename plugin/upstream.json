@@ -1,0 +1,13 @@
+{
+  "commit": "6a5b2ad009c70b710cd726d9f5a05eb051783b0d",
+  "retrieved": "2026-11-24",
+  "changes": [
+    "PenMods QML interface and Node transport",
+    "Per-network AES-GCM credential storage",
+    "HTTPS and query parsing fixes",
+    "2026-12-09: stricter iMC detection, portal path preservation, form-only login and response diagnostics",
+    "2026-12-11: on-device portal form, request and response diagnostics with redacted values",
+    "2026-12-16: iMC empty landing page recovery, form and session handling, manual verification images, connectivity checks"
+  ],
+  "repository": "https://github.com/xiroic-x/wifi-login"
+}
